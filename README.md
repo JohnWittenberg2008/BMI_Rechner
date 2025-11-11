@@ -1,7 +1,8 @@
 # BMI_Rechner
 ##Beschreibung
 Ein selbst Programmierter BMI Rechner.
-Der Nutzer gibt sein Gewicht und seine Größe ein und das Programm rechnet den BMI aus.
+Der Nutzer gibt sein Gewicht in kg  und seine Größe in m ein und das Programm rechnet den BMI aus.
 
 ##Was ich gelernt habe
-- Vertiefung von Einbindung eigener angaben 
+- Umgang mit 'Float'-Werten und mathematischen Formeln
+- if/elif/else Entscheidungslogik
